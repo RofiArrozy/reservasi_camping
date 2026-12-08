@@ -22,16 +22,5 @@
                 <x-button type="submit" class="w-full">Masuk</x-button>
             </form>
         </div>
-
-        {{-- Panel akun demo (hapus jika tidak diperlukan) --}}
-        <div class="mt-6 rounded-xl border border-dashed border-emerald-300 bg-emerald-50 p-4 text-sm">
-            <p class="font-semibold text-emerald-800">Akun demo</p>
-            <ul class="mt-2 space-y-1 text-emerald-900">
-                <li><span class="font-medium">Admin:</span> admin@demo.test / Admin#2026</li>
-                <li><span class="font-medium">Staff:</span> staff@demo.test / Staff#2026</li>
-                <li><span class="font-medium">User:</span> user@demo.test / User#2026</li>
-            </ul>
-        </div>
-
     </div>
 </x-layouts.app>
