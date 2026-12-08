@@ -1,4 +1,4 @@
-FROM php:8.3-cli AS build
+FROM php:8.4-cli AS build
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     git unzip libzip-dev libpng-dev libonig-dev libxml2-dev libsqlite3-dev \
