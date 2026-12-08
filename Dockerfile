@@ -16,6 +16,8 @@ COPY . .
 RUN composer install --no-dev --optimize-autoloader --no-interaction --prefer-dist
 RUN if [ -f package.json ]; then npm install && npm run build; fi
 RUN mkdir -p storage/framework/{sessions,views,cache} storage/logs bootstrap/cache \
-    && chmod -R 775 storage bootstrap/cache
+    && chmod -R 775 storage bootstrap/cache \
+    && rm -rf public/storage \
+    && php artisan storage:link
 
 CMD ["sh", "-c", "touch /tmp/database.sqlite && php artisan migrate:fresh --seed --force && php -S 0.0.0.0:${PORT:-8080} -t public"]
